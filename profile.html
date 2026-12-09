@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Admin Profile | Campus</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar">
+      <a class="brand" href="index.html" aria-label="Campus home">
+        <span class="brand-mark">C</span><span>campus<span class="brand-dot">.</span></span>
+      </a>
+      <div class="side-label">WORKSPACE</div>
+      <nav class="nav-links" aria-label="Main navigation">
+        <a class="nav-link" href="index.html#overview"><span class="nav-icon">▦</span> Overview</a>
+        <a class="nav-link" href="index.html#students"><span class="nav-icon">♙</span> Students</a>
+      </nav>
+      <div class="sidebar-bottom">
+        <a class="profile active-profile" href="profile.html" aria-current="page">
+          <div class="avatar">AD</div>
+          <div class="profile-text"><strong>Admin User</strong><small>Administrator</small></div>
+          <span class="profile-more">•••</span>
+        </a>
+      </div>
+    </aside>
+
+    <main class="main-content">
+      <header class="topbar">
+        <div class="breadcrumb"><a href="index.html">Workspace</a> <span>/</span> <strong>Admin Profile</strong></div>
+        <a class="secondary-button back-link" href="index.html">← Back to dashboard</a>
+      </header>
+
+      <section class="profile-page">
+        <div class="profile-page-heading">
+          <p class="eyebrow">ADMIN ACCOUNT</p>
+          <h1>Admin profile</h1>
+          <p class="subheading">View and manage your account information.</p>
+        </div>
+
+        <div class="profile-summary">
+          <div class="profile-avatar-large">AD</div>
+          <div>
+            <h3>Admin User</h3>
+            <p>@adminuser</p>
+          </div>
+          <span class="status-pill">Active</span>
+        </div>
+
+        <dl class="profile-details">
+          <div><dt>Username</dt><dd>adminuser</dd></div>
+          <div><dt>Full name</dt><dd>Admin User</dd></div>
+          <div><dt>Email</dt><dd>admin@campus.edu</dd></div>
+          <div><dt>Role</dt><dd>Administrator</dd></div>
+          <div><dt>Department</dt><dd>Campus Administration</dd></div>
+          <div><dt>Account status</dt><dd>Active</dd></div>
+        </dl>
+      </section>
+    </main>
+  </div>
+  <script>
+    if (localStorage.getItem("campus_theme") === "dark") {
+      document.body.classList.add("dark");
+    }
+  </script>
+</body>
+</html>
